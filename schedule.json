@@ -9,6 +9,16 @@
       "performer": "Mecori",
       "content": "アコギ弾き語り",
       "stage": "Station Stage"
+    },
+    {
+      "start": 1796482740,
+      "end": 1796493540,
+      "date": "12/05 23:59",
+      "today_time": "23:59",
+      "day": "2026-12-05",
+      "performer": "OpenMicBarEvent",
+      "content": "雑談＋オープンマイクイベント",
+      "stage": "SpotLightTalksBarShop"
     }
   ]
 }
