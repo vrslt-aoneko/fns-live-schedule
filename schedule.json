@@ -1,6 +1,16 @@
 {
   "events": [
     {
+      "start": 1796218200,
+      "end": 1796221800,
+      "date": "12/02 22:30",
+      "today_time": "22:30",
+      "day": "2026-12-02",
+      "performer": "Kosuke (key), az (vo)",
+      "content": "Jazz～pops",
+      "stage": "未定"
+    },
+    {
       "start": 1796482740,
       "end": 1796493540,
       "date": "12/05 23:59",
