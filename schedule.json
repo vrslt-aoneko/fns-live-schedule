@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "start": 1796222760,
-      "end": 1796224560,
-      "date": "12/02 23:46",
-      "today_time": "23:46",
-      "day": "2026-12-02",
-      "performer": "動作テスト",
-      "content": "システム動作確認",
-      "stage": "Station",
-      "instance_type": "Group Public予定"
-    },
-    {
       "start": 1796482740,
       "end": 1796493540,
       "date": "12/05 23:59",
