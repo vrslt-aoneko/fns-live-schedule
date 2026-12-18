@@ -1,17 +1,6 @@
 {
   "events": [
     {
-      "start": 1797586440,
-      "end": 1797588240,
-      "date": "12/18 18:34",
-      "today_time": "18:34",
-      "day": "2026-12-18",
-      "performer": "FNS動作確認（テスト）",
-      "content": "システム動作確認",
-      "stage": "Station",
-      "instance_type": "Public"
-    },
-    {
       "start": 1797693300,
       "end": 1797695100,
       "date": "12/20 00:15",
