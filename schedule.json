@@ -1,6 +1,17 @@
 {
   "events": [
     {
+      "start": 1797692340,
+      "end": 1797703140,
+      "date": "12/19 23:59",
+      "today_time": "23:59",
+      "day": "2026-12-19",
+      "performer": "OpenMicBarEvent",
+      "content": "雑談＋オープンマイクイベント",
+      "stage": "SpotLightTalksBarShop",
+      "instance_type": "GroupPublic"
+    },
+    {
       "start": 1797693300,
       "end": 1797695100,
       "date": "12/20 00:15",
