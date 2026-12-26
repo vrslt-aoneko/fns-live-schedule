@@ -10,6 +10,17 @@
       "content": "雑談＋オープンマイクイベント",
       "stage": "SpotLightTalksBarShop",
       "instance_type": "GroupPublic"
+    },
+    {
+      "start": 1798300860,
+      "end": 1798302660,
+      "date": "12/27 01:01",
+      "today_time": "01:01",
+      "day": "2026-12-27",
+      "performer": "SUSABI",
+      "content": "テスト仕様",
+      "stage": "店舗内",
+      "instance_type": "SLT Group pubric"
     }
   ]
 }
