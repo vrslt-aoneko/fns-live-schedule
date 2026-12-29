@@ -1,15 +1,3 @@
 {
-  "events": [
-    {
-      "start": 1798547400,
-      "end": 1798549200,
-      "date": "12/29 21:30",
-      "today_time": "21:30",
-      "day": "2026-12-29",
-      "performer": "DyingSuitcase",
-      "content": "スラッシュメタル",
-      "stage": "FNS WestGate公園内",
-      "instance_type": "パブリック"
-    }
-  ]
+  "events": []
 }
